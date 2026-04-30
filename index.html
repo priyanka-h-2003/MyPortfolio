@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Priyanka H — Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">PH<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag reveal">Electronics & Communication Engineer</p>
+      <h1 class="hero-title reveal">
+        <span class="line">Hi, I'm</span>
+        <span class="line accent">Priyanka H</span>
+      </h1>
+      <p class="hero-sub reveal">
+        Frontend Developer crafting responsive &amp; dynamic web experiences with React &amp; JavaScript.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label reveal">01 — About</div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2 class="section-title">Motivated to build<br/><em>beautiful things.</em></h2>
+          <p>I'm a B.E. graduate in Electronics & Communication from Bangalore Institute of Technology (CGPA 8.8), passionate about transforming ideas into clean, responsive web interfaces.</p>
+          <p>I specialise in React.js and JavaScript, with a strong eye for UX and accessible design. I love writing code that's not just functional — but elegant.</p>
+          <div class="about-langs">
+            <span>Kannada</span><span>English</span><span>Telugu</span><span>Hindi</span>
+          </div>
+        </div>
+        <div class="about-card reveal">
+          <div class="stat-grid">
+            <div class="stat">
+              <span class="stat-num" data-target="3">0</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="3">0</span>
+              <span class="stat-label">Core Languages</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="8.8">0</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-target="2">0</span>
+              <span class="stat-label">Languages Spoken</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label reveal">02 — Skills</div>
+      <h2 class="section-title reveal">Tech I work with</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">&#60;/&#62;</div>
+          <h3>Web Technologies</h3>
+          <ul>
+            <li><span class="skill-tag">HTML5</span></li>
+            <li><span class="skill-tag">CSS3</span></li>
+            <li><span class="skill-tag">JavaScript</span></li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">&#9881;</div>
+          <h3>Framework</h3>
+          <ul>
+            <li><span class="skill-tag">React.js</span></li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">&#128736;</div>
+          <h3>Tools</h3>
+          <ul>
+            <li><span class="skill-tag">Git</span></li>
+            <li><span class="skill-tag">GitHub</span></li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">&#128736;</div>
+          <h3>DataBase</h3>
+          <ul>
+            <li><span class="skill-tag">SQL</span></li>
+          </ul>
+        </div>
+
+         <div class="skill-card reveal">
+          <div class="skill-icon">&#128736;</div>
+          <h3>IDEs</h3>
+          <ul>
+            <li><span class="skill-tag">VS Code</span></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label reveal">03 — Projects</div>
+      <h2 class="section-title reveal">Things I've built</h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal" data-index="01">
+          <div class="project-top">
+            <div class="project-num">01</div>
+            <div class="project-links">
+              <a href="#" aria-label="GitHub" class="icon-link">&#128279;</a>
+            </div>
+          </div>
+          <h3>Portfolio Website</h3>
+          <p>A personal portfolio with responsive design, smooth scrolling, and interactive navigation showcasing projects and skills.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-index="02">
+          <div class="project-top">
+            <div class="project-num">02</div>
+            <div class="project-links">
+                <a href=" https://github.com/priyanka-h-2003/TaskFlow"
+              target="_blank" aria-label="GitHub" class="icon-link">&#127760;</a>
+
+              <a href=" https://priyanka-h-2003.github.io/TaskFlow/"
+              target="_blank" aria-label="Live Demo" class="icon-link">&#128279;</a>
+            </div>
+          </div>
+          <h3>To-Do List App</h3>
+          <p>A React-based task manager with add, delete, and mark-complete functionality, using React Hooks and localStorage for persistence.</p>
+          <div class="project-tech">
+            <span>React</span><span>JavaScript</span><span>localStorage</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-index="02">
+          <div class="project-top">
+            <div class="project-num">03</div>
+            <div class="project-links">
+              <a href="https://github.com/priyanka-h-2003/Weather-app"
+              target="_blank" aria-label="GitHub" class="icon-link">&#127760;</a>
+
+              <a href=" https://priyanka-h-2003.github.io/Weather-app/"
+              target="_blank" aria-label="Live Demo" class="icon-link">&#128279;</a>
+            </div>
+          </div>
+          <h3>Weather App</h3>
+          <p>Developed a Weather App that fetches and displays real-time weather data using the OpenWeatherMap API with asynchronous data handling and JSON parsing.</p>
+          <div class="project-tech">
+            <span>HTML5</span><span>CSS</span><span>JavaScript</span><span>API</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-label reveal">04 — Education</div>
+      <h2 class="section-title reveal">Academic Journey</h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2025</span>
+            <h3>B.E. in Electronics & Communication Engineering</h3>
+            <p>Bangalore Institute of Technology</p>
+            <span class="badge">CGPA: 8.8</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2022</span>
+            <h3>Diploma in Electronics & communication Engineering</h3>
+            <p>S.J. (Govt) Polytechnic, Bangalore</p>
+            <span class="badge">90%</span>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2018</span>
+            <h3>10th Grade (SSLC)</h3>
+            <p>Upgraded Govt High School (RMSA) Kengeri, Bengaluru</p>
+            <span class="badge">84.8%</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label reveal">05 — Contact</div>
+      <h2 class="section-title reveal">Let's connect</h2>
+      <p class="contact-sub reveal">I'm currently open to Frontend Developer opportunities. Feel free to reach out!</p>
+      <div class="contact-box reveal">
+        <a href="mailto:priyankah2003@gmail.com" class="contact-email">priyankah2003@gmail.com</a>
+        <div class="contact-details">
+          <span>&#128205; Bengaluru, Karnataka</span>
+          <span>&#128222; +91 7483283771</span>
+        </div>
+        <a href="mailto:priyankah2003@gmail.com" class="btn btn-primary">Say Hello &#8594;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Designed &amp; Built by <strong>Priyanka H</strong> &copy; 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
